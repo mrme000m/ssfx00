@@ -1,0 +1,106 @@
+# ByteRover & Agent Context
+.brv/
+.clinerules/
+.kilocode/
+.roo/
+
+# OS/IDE
+.DS_Store
+.vscode/
+*.swp
+*.swo
+
+# Environment & Secrets
+.env
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.sample
+frontend/.env
+backend/.env
+*.session
+backend/*.session
+*.session-journal
+backend/*.session-journal
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.conformance.db
+
+# Frontend (Node/React)
+node_modules/
+**/node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+dist/
+build/
+**/dist/
+**/build/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+**/*/frontend/node_modules/*/**
+
+# Package manager lock files (when using pnpm)
+frontend/package-lock.json
+backend/package-lock.json
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Temp/Misc
+.dev-*.tmp
+channel_export_*.json
+MeshAgent.mpkg/
+MeshAgent-agent.zip
+repomix-output-*
+depmix/*
+debug/*
+data/*
+
+# Generated/Runtime files
+signal_replay_results.json
+**/signal_replay_results.json
+tmp_*.md
+**/tmp_*.md
